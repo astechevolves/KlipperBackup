@@ -3,7 +3,7 @@
   "appearance": {
     "show_widget_labels": true
   },
-  "config_version": 36,
+  "config_version": 37,
   "dark_mode": true,
   "display": {
     "animations_enabled": true,
@@ -326,80 +326,49 @@
         ]
       },
       "hardware": {
-        "expected": [
-          "heater_bed",
-          "extruder",
-          "fan_generic T0_part_fan",
-          "heater_fan T0_hotend_fan",
-          "neopixel Top_Hat_LEDs",
-          "filament_switch_sensor T0_filament_sensor",
-          "toolchanger",
-          "fan_generic T1_part_fan",
-          "heater_fan T1_hotend_fan",
-          "fan_generic T2_part_fan",
-          "heater_fan T2_hotend_fan",
-          "temperature_fan _leviathan_mcu_fans"
-        ],
-        "last_snapshot": {
-          "fans": [
-            "fan_generic T0_part_fan",
-            "heater_fan T0_hotend_fan",
-            "fan_generic T1_part_fan",
-            "heater_fan T1_hotend_fan",
-            "fan_generic T2_part_fan",
-            "heater_fan T2_hotend_fan",
-            "fan_generic T3_part_fan",
-            "heater_fan T3_hotend_fan",
-            "fan_generic T4_part_fan",
-            "heater_fan T4_hotend_fan",
-            "heater_fan nevermore_fan",
-            "temperature_fan _leviathan_mcu_fans"
-          ],
-          "filament_sensors": [
-            "filament_switch_sensor T0_filament_sensor",
-            "filament_switch_sensor T1_filament_sensor",
-            "filament_switch_sensor T2_filament_sensor",
-            "filament_switch_sensor T3_filament_sensor",
-            "filament_switch_sensor T4_filament_sensor"
-          ],
-          "heaters": [
-            "heater_bed",
-            "extruder",
-            "extruder1",
-            "extruder2",
-            "extruder3",
-            "extruder4"
-          ],
-          "leds": [
-            "neopixel _Toolhead0_LEDs",
-            "neopixel _Toolhead1_LEDs",
-            "neopixel _Toolhead2_LEDs",
-            "neopixel _Toolhead3_LEDs",
-            "neopixel _Toolhead4_LEDs",
-            "neopixel Top_Hat_LEDs"
-          ],
-          "sensors": [
-            "temperature_sensor T0_temp",
-            "temperature_sensor T1_temp",
-            "temperature_sensor T2_temp",
-            "temperature_sensor T3_temp",
-            "temperature_sensor T4_temp",
-            "temperature_sensor beacon_coil",
-            "tmc5160 stepper_x",
-            "tmc5160 stepper_x1",
-            "tmc5160 stepper_y",
-            "tmc5160 stepper_y1",
-            "temperature_sensor chamber_temp",
-            "temperature_fan _leviathan_mcu_fans"
-          ],
-          "timestamp": "2026-12-19T14:05:04Z"
-        },
-        "optional": [
-          "fan_generic T3_part_fan",
-          "heater_fan T3_hotend_fan",
-          "fan_generic T4_part_fan",
-          "heater_fan T4_hotend_fan"
-        ]
+        "inventory": {
+          "extruder": "seen",
+          "extruder1": "acknowledged",
+          "extruder2": "acknowledged",
+          "extruder3": "acknowledged",
+          "extruder4": "acknowledged",
+          "fan_generic T0_part_fan": "seen",
+          "fan_generic T1_part_fan": "seen",
+          "fan_generic T2_part_fan": "seen",
+          "fan_generic T3_part_fan": "ignored",
+          "fan_generic T4_part_fan": "ignored",
+          "filament_switch_sensor T0_filament_sensor": "seen",
+          "filament_switch_sensor T1_filament_sensor": "acknowledged",
+          "filament_switch_sensor T2_filament_sensor": "acknowledged",
+          "filament_switch_sensor T3_filament_sensor": "acknowledged",
+          "filament_switch_sensor T4_filament_sensor": "acknowledged",
+          "heater_bed": "seen",
+          "heater_fan T0_hotend_fan": "seen",
+          "heater_fan T1_hotend_fan": "seen",
+          "heater_fan T2_hotend_fan": "seen",
+          "heater_fan T3_hotend_fan": "ignored",
+          "heater_fan T4_hotend_fan": "ignored",
+          "heater_fan nevermore_fan": "acknowledged",
+          "neopixel Top_Hat_LEDs": "seen",
+          "neopixel _Toolhead0_LEDs": "acknowledged",
+          "neopixel _Toolhead1_LEDs": "acknowledged",
+          "neopixel _Toolhead2_LEDs": "acknowledged",
+          "neopixel _Toolhead3_LEDs": "acknowledged",
+          "neopixel _Toolhead4_LEDs": "acknowledged",
+          "temperature_fan _leviathan_mcu_fans": "seen",
+          "temperature_sensor T0_temp": "acknowledged",
+          "temperature_sensor T1_temp": "acknowledged",
+          "temperature_sensor T2_temp": "acknowledged",
+          "temperature_sensor T3_temp": "acknowledged",
+          "temperature_sensor T4_temp": "acknowledged",
+          "temperature_sensor beacon_coil": "acknowledged",
+          "temperature_sensor chamber_temp": "acknowledged",
+          "tmc5160 stepper_x": "acknowledged",
+          "tmc5160 stepper_x1": "acknowledged",
+          "tmc5160 stepper_y": "acknowledged",
+          "tmc5160 stepper_y1": "acknowledged",
+          "toolchanger": "acknowledged"
+        }
       },
       "heaters": {
         "bed": "heater_bed",
