@@ -333,8 +333,8 @@
           "extruder3": "acknowledged",
           "extruder4": "acknowledged",
           "fan_generic T0_part_fan": "seen",
-          "fan_generic T1_part_fan": "seen",
-          "fan_generic T2_part_fan": "seen",
+          "fan_generic T1_part_fan": "acknowledged",
+          "fan_generic T2_part_fan": "acknowledged",
           "fan_generic T3_part_fan": "ignored",
           "fan_generic T4_part_fan": "ignored",
           "filament_switch_sensor T0_filament_sensor": "seen",
@@ -344,18 +344,18 @@
           "filament_switch_sensor T4_filament_sensor": "acknowledged",
           "heater_bed": "seen",
           "heater_fan T0_hotend_fan": "seen",
-          "heater_fan T1_hotend_fan": "seen",
-          "heater_fan T2_hotend_fan": "seen",
+          "heater_fan T1_hotend_fan": "acknowledged",
+          "heater_fan T2_hotend_fan": "acknowledged",
           "heater_fan T3_hotend_fan": "ignored",
           "heater_fan T4_hotend_fan": "ignored",
           "heater_fan nevermore_fan": "acknowledged",
-          "neopixel Top_Hat_LEDs": "seen",
+          "neopixel Top_Hat_LEDs": "acknowledged",
           "neopixel _Toolhead0_LEDs": "acknowledged",
           "neopixel _Toolhead1_LEDs": "acknowledged",
           "neopixel _Toolhead2_LEDs": "acknowledged",
           "neopixel _Toolhead3_LEDs": "acknowledged",
           "neopixel _Toolhead4_LEDs": "acknowledged",
-          "temperature_fan _leviathan_mcu_fans": "seen",
+          "temperature_fan _leviathan_mcu_fans": "acknowledged",
           "temperature_sensor T0_temp": "acknowledged",
           "temperature_sensor T1_temp": "acknowledged",
           "temperature_sensor T2_temp": "acknowledged",
@@ -451,6 +451,21 @@
       },
       "maintenance": {
         "meters": {
+          "belt_tension": {
+            "interval_h": 300,
+            "notified": false,
+            "used_h": 0.0
+          },
+          "electronics_fans": {
+            "interval_h": 0,
+            "notified": false,
+            "used_h": 0.0
+          },
+          "extruder": {
+            "interval_h": 300,
+            "notified": false,
+            "used_h": 0.0
+          },
           "filter": {
             "interval_h": 200,
             "notified": false,
@@ -463,6 +478,11 @@
           },
           "rails": {
             "interval_h": 300,
+            "notified": false,
+            "used_h": 87.16722222232073
+          },
+          "z_axis": {
+            "interval_h": 500,
             "notified": false,
             "used_h": 87.16722222232073
           }
