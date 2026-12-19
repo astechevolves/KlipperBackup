@@ -65,18 +65,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 266,
-        "phases": {
-          "HOMING": 30,
-          "PURGING": 11,
-          "QGL": 63
-        },
-        "temp_bucket": 2,
-        "timestamp": 1795311295,
-        "total": 305,
-        "window": 1
-      },
-      {
         "heating": 8,
         "phases": {},
         "temp_bucket": 2,
@@ -244,6 +232,20 @@
         "timestamp": 1797690038,
         "total": 467,
         "window": 1
+      },
+      {
+        "heating": 70,
+        "phases": {
+          "BED_MESH": 77,
+          "HOMING": 31,
+          "PURGING": 11,
+          "QGL": 12
+        },
+        "skipped": [],
+        "temp_bucket": 2,
+        "timestamp": 1797706993,
+        "total": 186,
+        "window": 1
       }
     ]
   },
@@ -253,7 +255,7 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Modular_Yarn_box_-_155_mm.gcode\",\"job_id\":\"0001C3\",\"object_height\":5.4,\"start_time\":1797706541.6624367}",
+        "last_occupied": "{\"filename\":\"Modular_Yarn_box_-_155_mm.gcode\",\"job_id\":\"0001C4\",\"object_height\":5.4,\"start_time\":1797706807.146578}",
         "outlines": "{\"filename\":\"Modular_Yarn_box_-_155_mm.gcode\",\"objects\":[[[96.4,51.4],[102.4,30.6],[104.4,28.6],[228.6,28.6],[249.4,34.6],[251.4,36.6],[251.4,160.8],[245.4,181.6],[243.4,183.6],[119.2,183.6],[98.4,177.6],[96.4,175.6],[96.4,51.4]],[[176.2,210.0],[182.2,189.2],[184.2,187.2],[308.4,187.2],[329.2,193.2],[331.2,195.2],[331.2,319.4],[325.2,340.2],[323.2,342.2],[199.0,342.2],[178.2,336.2],[176.2,334.2],[176.2,210.0]],[[17.5,209.5],[23.5,188.7],[25.5,186.7],[149.7,186.7],[170.5,192.7],[172.5,194.7],[172.5,318.9],[166.5,339.7],[164.5,341.7],[40.3,341.7],[19.5,335.7],[17.5,333.7],[17.5,209.5]]]}"
       },
       "default_macros": {
@@ -457,7 +459,7 @@
           "belt_tension": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 4.401944444445038
+            "used_h": 8.8038888888876
           },
           "electronics_fans": {
             "interval_h": 0,
@@ -467,30 +469,30 @@
           "extruder": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 4.401944444445038
+            "used_h": 8.8038888888876
           },
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 91.56916666683624
+            "used_h": 95.97111111135175
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 91.56916666683624
+            "used_h": 95.97111111135175
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 91.56916666683624
+            "used_h": 95.97111111135175
           },
           "z_axis": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 91.56916666683624
+            "used_h": 95.97111111135175
           }
         },
-        "total_h": 91.56916666683624
+        "total_h": 95.97111111135175
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
@@ -835,10 +837,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.2221444845199585
+        "heat_rate": 0.19751200079917908
       },
       "heater_bed": {
-        "heat_rate": 6.979933738708496
+        "heat_rate": 13.407567977905273
       }
     }
   },
