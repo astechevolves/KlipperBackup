@@ -392,7 +392,7 @@
             "temperature_sensor chamber_temp",
             "temperature_fan _leviathan_mcu_fans"
           ],
-          "timestamp": "2026-11-27T18:29:01Z"
+          "timestamp": "2026-12-19T14:05:04Z"
         },
         "optional": [
           "fan_generic T3_part_fan",
