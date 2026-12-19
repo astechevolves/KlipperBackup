@@ -59,6 +59,9 @@
   "motion": {
     "jog_mode": 1
   },
+  "plugin_install_declined": true,
+  "plugin_prompt_snoozed_at": 1797689186,
+  "plugin_prompt_unmeasured_starts": 0,
   "print_start_history": {
     "entries": [
       {
