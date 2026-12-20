@@ -65,18 +65,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 26,
-        "phases": {
-          "HOMING": 27,
-          "PURGING": 11,
-          "QGL": 45
-        },
-        "temp_bucket": 2,
-        "timestamp": 1795405011,
-        "total": 124,
-        "window": 1
-      },
-      {
         "heating": 30,
         "phases": {
           "HOMING": 27,
@@ -254,6 +242,18 @@
         "timestamp": 1797784570,
         "total": 179,
         "window": 1
+      },
+      {
+        "heating": 37,
+        "phases": {
+          "HOMING": 31,
+          "PURGING": 18,
+          "QGL": 46
+        },
+        "temp_bucket": 2,
+        "timestamp": 1797786446,
+        "total": 128,
+        "window": 1
       }
     ]
   },
@@ -263,8 +263,8 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Nozzle temperature test.gcode\",\"job_id\":\"0001C7\",\"object_height\":50.0,\"start_time\":1797784390.5018117}",
-        "outlines": "{\"filename\":\"Nozzle temperature test.gcode\",\"objects\":[[[151.8,167.5],[192.6,167.6],[193.7,167.9],[194.7,168.4],[195.5,169.2],[196.2,170.2],[196.3,174.7],[195.5,175.8],[194.5,176.6],[193.3,177.2],[192.1,177.5],[151.8,177.5],[151.8,167.5]]]}"
+        "last_occupied": "{\"filename\":\"Max volumetric speed test.gcode\",\"job_id\":\"0001C8\",\"object_height\":31.88,\"start_time\":1797786318.3566513}",
+        "outlines": "{\"filename\":\"Max volumetric speed test.gcode\",\"objects\":[[[84.0,122.5],[264.0,122.5],[264.0,222.5],[84.0,222.5]]]}"
       },
       "default_macros": {
         "cooldown": "TURN_OFF_HEATERS",
@@ -467,7 +467,7 @@
           "belt_tension": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 15.799722222199659
+            "used_h": 16.252222222199894
           },
           "electronics_fans": {
             "interval_h": 0,
@@ -477,30 +477,30 @@
           "extruder": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 15.799722222199659
+            "used_h": 16.252222222199894
           },
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 102.96694444479802
+            "used_h": 103.41944444480532
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 102.96694444479802
+            "used_h": 103.41944444480532
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 102.96694444479802
+            "used_h": 103.41944444480532
           },
           "z_axis": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 102.96694444479802
+            "used_h": 103.41944444480532
           }
         },
-        "total_h": 102.96694444479802
+        "total_h": 103.41944444480532
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
@@ -845,7 +845,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.2418365478515625
+        "heat_rate": 0.32929426431655884
       },
       "heater_bed": {
         "heat_rate": 4.687102317810059
