@@ -65,19 +65,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 249,
-        "phases": {
-          "BED_MESH": 69,
-          "HOMING": 28,
-          "PURGING": 11,
-          "QGL": 15
-        },
-        "temp_bucket": 1,
-        "timestamp": 1795749070,
-        "total": 438,
-        "window": 1
-      },
-      {
         "heating": 68,
         "phases": {
           "HOMING": 21,
@@ -256,6 +243,19 @@
         "timestamp": 1797913373,
         "total": 533,
         "window": 1
+      },
+      {
+        "heating": 553,
+        "phases": {
+          "BED_MESH": 57,
+          "HOMING": 31,
+          "PURGING": 88,
+          "QGL": 18
+        },
+        "temp_bucket": 1,
+        "timestamp": 1797949403,
+        "total": 594,
+        "window": 1
       }
     ]
   },
@@ -265,7 +265,7 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Hugin and Munin_plate_2.gcode\",\"job_id\":\"0001CD\",\"object_height\":29.0,\"start_time\":1797946492.0735264}",
+        "last_occupied": "{\"filename\":\"Hugin and Munin_plate_2.gcode\",\"job_id\":\"0001CE\",\"object_height\":29.0,\"start_time\":1797948809.0314245}",
         "outlines": "{\"filename\":\"Hugin and Munin_plate_2.gcode\",\"objects\":[[[61.9,143.6],[284.9,143.6],[284.9,279.8],[61.9,279.8]]]}"
       },
       "default_macros": {
@@ -469,7 +469,7 @@
           "belt_tension": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 32.85861111113349
+            "used_h": 33.457777777794504
           },
           "electronics_fans": {
             "interval_h": 0,
@@ -479,30 +479,30 @@
           "extruder": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 32.85861111113349
+            "used_h": 33.457777777794504
           },
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 120.0258333339623
+            "used_h": 120.62500000063864
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 120.0258333339623
+            "used_h": 120.62500000063864
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 120.0258333339623
+            "used_h": 120.62500000063864
           },
           "z_axis": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 120.0258333339623
+            "used_h": 120.62500000063864
           }
         },
-        "total_h": 120.0258333339623
+        "total_h": 120.62500000063864
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
@@ -847,10 +847,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.225761279463768
+        "heat_rate": 0.1881140023469925
       },
       "heater_bed": {
-        "heat_rate": 8.362898826599121
+        "heat_rate": 9.35528564453125
       }
     }
   },
