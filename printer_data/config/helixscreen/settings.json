@@ -266,8 +266,8 @@
       },
       "bed_occupancy": {
         "cleared": "{\"filename\":\"\",\"job_id\":\"0001D5\",\"object_height\":0.0,\"start_time\":1798081486.2330892}",
-        "last_occupied": "{\"filename\":\"No Meter Death Grip_No Meter.gcode\",\"job_id\":\"0001D8\",\"object_height\":29.0,\"start_time\":1798138018.5400162}",
-        "outlines": "{\"filename\":\"No Meter Death Grip_No Meter.gcode\",\"objects\":[[[66.4,151.8],[289.4,151.8],[289.4,288.0],[66.4,288.0]]]}"
+        "last_occupied": "{\"filename\":\"Night Cap lid_No Meter.gcode\",\"job_id\":\"0001D9\",\"object_height\":29.0,\"start_time\":1798159565.4747458}",
+        "outlines": "{\"filename\":\"Night Cap lid_No Meter.gcode\",\"objects\":[[[66.4,151.8],[289.4,151.8],[289.4,288.0],[66.4,288.0]]]}"
       },
       "default_macros": {
         "cooldown": "TURN_OFF_HEATERS",
