@@ -65,19 +65,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 553,
-        "phases": {
-          "BED_MESH": 57,
-          "HOMING": 31,
-          "PURGING": 88,
-          "QGL": 18
-        },
-        "temp_bucket": 1,
-        "timestamp": 1797949403,
-        "total": 594,
-        "window": 1
-      },
-      {
         "heating": 206,
         "phases": {
           "BED_MESH": 74,
@@ -257,6 +244,18 @@
         "timestamp": 1798301011,
         "total": 310,
         "window": 1
+      },
+      {
+        "heating": 104,
+        "phases": {
+          "HOMING": 27,
+          "PURGING": 128,
+          "QGL": 54
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798316413,
+        "total": 313,
+        "window": 1
       }
     ]
   },
@@ -267,8 +266,8 @@
       },
       "bed_occupancy": {
         "cleared": "{\"filename\":\"\",\"job_id\":\"0001D5\",\"object_height\":0.0,\"start_time\":1798081486.2330892}",
-        "last_occupied": "{\"filename\":\"Jacobs_Ladder_Tie.gcode\",\"job_id\":\"0001DD\",\"object_height\":17.6,\"start_time\":1798300701.0782413}",
-        "outlines": "{\"filename\":\"Jacobs_Ladder_Tie.gcode\",\"objects\":[[[116.6,215.4],[130.5,199.0],[152.7,199.0],[166.6,215.4],[166.6,236.0],[116.6,236.0],[116.6,215.4]],[[153.7,255.1],[153.8,254.0],[154.2,252.9],[154.8,252.0],[155.5,251.2],[178.5,231.9],[178.8,231.8],[179.2,231.9],[202.1,251.2],[202.9,252.0],[203.5,252.9],[203.8,254.0],[204.0,255.1],[204.0,283.0],[153.7,283.0],[153.7,255.1]],[[103.5,191.3],[110.2,177.9],[110.7,177.3],[111.6,176.8],[112.3,176.6],[140.8,176.6],[141.7,176.8],[142.5,177.2],[143.2,177.9],[143.7,178.8],[143.8,179.7],[143.8,184.5],[143.6,185.5],[143.1,186.3],[142.1,187.4],[116.7,197.5],[103.5,197.6],[103.5,191.3]],[[54.7,68.3],[54.8,68.1],[89.4,38.4],[318.6,305.6],[318.7,305.9],[318.6,306.1],[284.3,335.6],[284.0,335.7],[283.7,335.5],[54.8,68.6],[54.7,68.3]]]}"
+        "last_occupied": "{\"filename\":\"Offset Meter_ Cigar Design_Offset Lid.gcode\",\"job_id\":\"0001DE\",\"object_height\":29.0,\"start_time\":1798316100.715856}",
+        "outlines": "{\"filename\":\"Offset Meter_ Cigar Design_Offset Lid.gcode\",\"objects\":[[[62.5,104.4],[285.5,104.4],[285.5,240.6],[62.5,240.6]]]}"
       },
       "default_macros": {
         "cooldown": "TURN_OFF_HEATERS",
@@ -471,7 +470,7 @@
           "belt_tension": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 66.44222222199018
+            "used_h": 69.43694444426075
           },
           "electronics_fans": {
             "interval_h": 0,
@@ -481,30 +480,30 @@
           "extruder": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 66.44222222199018
+            "used_h": 69.43694444426075
           },
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 153.6094444443054
+            "used_h": 156.60416666642277
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 153.6094444443054
+            "used_h": 156.60416666642277
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 153.6094444443054
+            "used_h": 156.60416666642277
           },
           "z_axis": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 153.6094444443054
+            "used_h": 156.60416666642277
           }
         },
-        "total_h": 153.6094444443054
+        "total_h": 156.60416666642277
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
@@ -849,7 +848,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.2159264087677002
+        "heat_rate": 0.2030894160270691
       },
       "heater_bed": {
         "heat_rate": 9.409926414489746
