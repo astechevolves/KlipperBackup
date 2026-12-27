@@ -65,19 +65,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 57,
-        "phases": {
-          "HOMING": 28,
-          "PURGING": 11,
-          "QGL": 134
-        },
-        "skipped": [],
-        "temp_bucket": 2,
-        "timestamp": 1797952892,
-        "total": 247,
-        "window": 1
-      },
-      {
         "heating": 246,
         "phases": {
           "BED_MESH": 84,
@@ -254,6 +241,20 @@
         "timestamp": 1798338193,
         "total": 153,
         "window": 1
+      },
+      {
+        "heating": 123,
+        "phases": {
+          "BED_MESH": 51,
+          "HOMING": 29,
+          "PURGING": 11,
+          "QGL": 12
+        },
+        "skipped": [],
+        "temp_bucket": 2,
+        "timestamp": 1798384019,
+        "total": 154,
+        "window": 1
       }
     ]
   },
@@ -264,7 +265,7 @@
       },
       "bed_occupancy": {
         "cleared": "{\"filename\":\"\",\"job_id\":\"0001D5\",\"object_height\":0.0,\"start_time\":1798081486.2330892}",
-        "last_occupied": "{\"filename\":\"Olight_Arkfeld_Ultra_Charging_stand_(4_Versions).gcode\",\"job_id\":\"0001E1\",\"object_height\":34.0,\"start_time\":1798383292.7683759}",
+        "last_occupied": "{\"filename\":\"Olight_Arkfeld_Ultra_Charging_stand_(4_Versions).gcode\",\"job_id\":\"0001E2\",\"object_height\":34.0,\"start_time\":1798383864.4925928}",
         "outlines": "{\"filename\":\"Olight_Arkfeld_Ultra_Charging_stand_(4_Versions).gcode\",\"objects\":[[[200.3,101.6],[268.5,101.6],[268.5,158.1],[200.3,158.1]]]}"
       },
       "default_macros": {
@@ -468,7 +469,7 @@
           "belt_tension": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 74.75194444434655
+            "used_h": 75.45527777769124
           },
           "electronics_fans": {
             "interval_h": 0,
@@ -478,30 +479,30 @@
           "extruder": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 74.75194444434655
+            "used_h": 75.45527777769124
           },
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 161.91916666623666
+            "used_h": 162.62249999954537
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 161.91916666623666
+            "used_h": 162.62249999954537
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 161.91916666623666
+            "used_h": 162.62249999954537
           },
           "z_axis": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 161.91916666623666
+            "used_h": 162.62249999954537
           }
         },
-        "total_h": 161.91916666623666
+        "total_h": 162.62249999954537
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
@@ -846,10 +847,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.21114276349544525
+        "heat_rate": 0.2229355275630951
       },
       "heater_bed": {
-        "heat_rate": 9.623510360717773
+        "heat_rate": 9.511322021484375
       }
     }
   },
