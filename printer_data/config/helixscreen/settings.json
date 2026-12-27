@@ -65,19 +65,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 196,
-        "phases": {
-          "BED_MESH": 66,
-          "HOMING": 29,
-          "PURGING": 11,
-          "QGL": 12
-        },
-        "temp_bucket": 2,
-        "timestamp": 1797952540,
-        "total": 174,
-        "window": 1
-      },
-      {
         "heating": 57,
         "phases": {
           "HOMING": 28,
@@ -255,6 +242,18 @@
         "timestamp": 1798327484,
         "total": 149,
         "window": 1
+      },
+      {
+        "heating": 98,
+        "phases": {
+          "HOMING": 28,
+          "PURGING": 11,
+          "QGL": 61
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798338193,
+        "total": 153,
+        "window": 1
       }
     ]
   },
@@ -265,7 +264,7 @@
       },
       "bed_occupancy": {
         "cleared": "{\"filename\":\"\",\"job_id\":\"0001D5\",\"object_height\":0.0,\"start_time\":1798081486.2330892}",
-        "last_occupied": "{\"filename\":\"Offset Meter_ Cigar Design_Offset Lid.gcode\",\"job_id\":\"0001DF\",\"object_height\":29.0,\"start_time\":1798327335.246278}",
+        "last_occupied": "{\"filename\":\"Offset Meter_ Cigar Design_Offset Lid.gcode\",\"job_id\":\"0001E0\",\"object_height\":29.0,\"start_time\":1798338039.5747323}",
         "outlines": "{\"filename\":\"Offset Meter_ Cigar Design_Offset Lid.gcode\",\"objects\":[[[62.5,104.4],[285.5,104.4],[285.5,240.6],[62.5,240.6]]]}"
       },
       "default_macros": {
@@ -469,7 +468,7 @@
           "belt_tension": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 72.09444444430365
+            "used_h": 74.75194444434655
           },
           "electronics_fans": {
             "interval_h": 0,
@@ -479,30 +478,30 @@
           "extruder": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 72.09444444430365
+            "used_h": 74.75194444434655
           },
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 159.26166666632972
+            "used_h": 161.91916666623666
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 159.26166666632972
+            "used_h": 161.91916666623666
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 159.26166666632972
+            "used_h": 161.91916666623666
           },
           "z_axis": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 159.26166666632972
+            "used_h": 161.91916666623666
           }
         },
-        "total_h": 159.26166666632972
+        "total_h": 161.91916666623666
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
@@ -820,7 +819,7 @@
       "type": "Voron 2.4",
       "wizard_completed": true,
       "z_offset": {
-        "step_index": 2
+        "step_index": 3
       }
     },
     "show_printer_switcher": false
@@ -847,10 +846,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.22202333807945251
+        "heat_rate": 0.21114276349544525
       },
       "heater_bed": {
-        "heat_rate": 9.409926414489746
+        "heat_rate": 9.623510360717773
       }
     }
   },
