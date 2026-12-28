@@ -14,9 +14,9 @@
     "gcode_render_mode": 3,
     "glass_probe": {
       "board": "egl/4c/100bm/1280x400/32bpp",
-      "frame_ms": 3.689103,
+      "frame_ms": 5.380479,
       "passed": true,
-      "version": "1.2.0-beta.2 (887706d)"
+      "version": "1.2.0-beta.5 (d52903f)"
     },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
