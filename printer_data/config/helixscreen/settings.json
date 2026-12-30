@@ -65,19 +65,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 440,
-        "phases": {
-          "BED_MESH": 58,
-          "HOMING": 31,
-          "PURGING": 122,
-          "QGL": 15
-        },
-        "temp_bucket": 1,
-        "timestamp": 1798082081,
-        "total": 595,
-        "window": 1
-      },
-      {
         "heating": 145,
         "phases": {
           "HOMING": 21,
@@ -254,6 +241,19 @@
         "timestamp": 1798411394,
         "total": 243,
         "window": 1
+      },
+      {
+        "heating": 10,
+        "phases": {
+          "HOMING": 29,
+          "PURGING": 11,
+          "QGL": 58
+        },
+        "skipped": [],
+        "temp_bucket": 2,
+        "timestamp": 1798650638,
+        "total": 140,
+        "window": 1
       }
     ]
   },
@@ -264,7 +264,7 @@
       },
       "bed_occupancy": {
         "cleared": "{\"filename\":\"\",\"job_id\":\"0001D5\",\"object_height\":0.0,\"start_time\":1798081486.2330892}",
-        "last_occupied": "{\"filename\":\"Card_Case_–_Latch_Box_with_Tray.gcode\",\"job_id\":\"0001E6\",\"object_height\":44.8,\"start_time\":1798649682.9767053}",
+        "last_occupied": "{\"filename\":\"Card_Case_–_Latch_Box_with_Tray.gcode\",\"job_id\":\"0001E7\",\"object_height\":44.8,\"start_time\":1798650498.8894403}",
         "outlines": "{\"filename\":\"Card_Case_–_Latch_Box_with_Tray.gcode\",\"objects\":[[[123.2,94.1],[231.7,94.1],[231.7,184.8],[123.2,184.8]],[[196.7,183.8],[197.1,183.0],[197.9,182.7],[257.4,182.7],[257.9,182.8],[258.3,183.2],[258.5,183.8],[258.5,274.3],[258.3,274.8],[257.9,275.2],[257.4,275.4],[197.9,275.4],[197.3,275.2],[196.9,274.8],[196.7,274.3],[196.7,183.8]],[[165.7,209.0],[195.7,209.0],[195.7,243.6],[195.5,244.7],[194.8,246.3],[194.0,247.2],[193.1,248.0],[191.5,248.7],[189.7,249.0],[171.2,249.0],[170.0,248.7],[168.5,248.1],[167.5,247.2],[166.8,246.3],[166.0,244.7],[165.7,243.0],[165.7,209.0]],[[70.6,178.8],[161.3,178.8],[161.3,287.3],[70.6,287.3]]]}"
       },
       "default_macros": {
@@ -468,7 +468,7 @@
           "belt_tension": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 77.84777777772779
+            "used_h": 80.83027777777593
           },
           "electronics_fans": {
             "interval_h": 0,
@@ -478,30 +478,30 @@
           "extruder": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 77.84777777772779
+            "used_h": 80.83027777777593
           },
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 165.01499999946608
+            "used_h": 167.99749999936165
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 165.01499999946608
+            "used_h": 167.99749999936165
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 165.01499999946608
+            "used_h": 167.99749999936165
           },
           "z_axis": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 165.01499999946608
+            "used_h": 167.99749999936165
           }
         },
-        "total_h": 165.01499999946608
+        "total_h": 167.99749999936165
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
@@ -846,7 +846,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.23984940350055695
+        "heat_rate": 0.2184261679649353
       },
       "heater_bed": {
         "heat_rate": 9.039639472961426
