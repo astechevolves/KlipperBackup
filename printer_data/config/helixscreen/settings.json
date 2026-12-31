@@ -265,7 +265,7 @@
       },
       "bed_occupancy": {
         "cleared": "{\"filename\":\"\",\"job_id\":\"0001D5\",\"object_height\":0.0,\"start_time\":1798081486.2330892}",
-        "last_occupied": "{\"filename\":\"Bottom.gcode\",\"job_id\":\"0001EB\",\"object_height\":54.0,\"start_time\":1798725615.10223}",
+        "last_occupied": "{\"filename\":\"Bottom.gcode\",\"job_id\":\"0001EC\",\"object_height\":54.0,\"start_time\":1798725780.77229}",
         "outlines": "{\"filename\":\"Bottom.gcode\",\"objects\":[[[63.0,98.4],[285.0,98.4],[285.0,249.6],[63.0,249.6]]]}"
       },
       "default_macros": {
