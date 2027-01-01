@@ -817,15 +817,7 @@
         "hotend": "extruder"
       },
       "tune": {
-        "print_changes": {
-          "file": "Disc.gcode",
-          "started": 1798834463,
-          "z": {
-            "head": 4,
-            "left": -675,
-            "moved": 90
-          }
-        }
+        "print_changes": {}
       },
       "type": "Voron 2.4",
       "wizard_completed": true,
