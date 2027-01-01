@@ -1,1 +1,20 @@
 # offset of the nozzle's orifice in relation to tool 0, so T0 is always null. Negative value means closer to the bed.
+[tool T1]
+gcode_x_offset: -0.048
+gcode_y_offset: 0.231
+gcode_z_offset: 0.256
+
+[tool T2]
+gcode_x_offset: 0.044
+gcode_y_offset: 0.573
+gcode_z_offset: 0.035
+
+[tool T3]
+gcode_x_offset: 0.417
+gcode_y_offset: 0.589
+gcode_z_offset: -0.577
+
+[tool T4]
+gcode_x_offset: -0.026
+gcode_y_offset: 0.368
+gcode_z_offset: 0.050
